@@ -1,0 +1,6 @@
+# Colab already provides: numpy, scipy, pandas, scikit-learn, torch, matplotlib
+pyamg>=5.0
+xgboost>=2.0
+shap>=0.44
+pyreadr>=0.5
+tabulate>=0.9

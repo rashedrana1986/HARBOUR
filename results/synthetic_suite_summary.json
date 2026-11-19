@@ -1,0 +1,79 @@
+{
+ "chosen_rule": "max",
+ "mean_auroc": {
+  "fisher": 0.7803,
+  "max": 0.8088
+ },
+ "worst_case_auroc": {
+  "fisher": 0.007,
+  "max": 0.0116
+ },
+ "overall": {
+  "S": 0.6655,
+  "e": 0.6748,
+  "gap": 0.6511,
+  "fisher": 0.7803,
+  "max": 0.8088,
+  "knn_dist": 0.6762,
+  "false_reject": 0.0539,
+  "detect": 0.5997
+ },
+ "by_kind": {
+  "S": {
+   "edge": 0.471,
+   "far": 0.811,
+   "gap": 0.774,
+   "overlap": 0.722,
+   "partial": 0.55
+  },
+  "e": {
+   "edge": 0.563,
+   "far": 1.0,
+   "gap": 0.661,
+   "overlap": 0.192,
+   "partial": 0.958
+  },
+  "gap": {
+   "edge": 0.151,
+   "far": 0.808,
+   "gap": 0.973,
+   "overlap": 0.766,
+   "partial": 0.558
+  },
+  "fisher": {
+   "edge": 0.459,
+   "far": 0.996,
+   "gap": 0.954,
+   "overlap": 0.563,
+   "partial": 0.928
+  },
+  "max": {
+   "edge": 0.507,
+   "far": 0.997,
+   "gap": 0.97,
+   "overlap": 0.63,
+   "partial": 0.94
+  },
+  "knn_dist": {
+   "edge": 0.566,
+   "far": 1.0,
+   "gap": 0.666,
+   "overlap": 0.189,
+   "partial": 0.96
+  },
+  "false_reject": {
+   "edge": 0.052,
+   "far": 0.057,
+   "gap": 0.054,
+   "overlap": 0.054,
+   "partial": 0.052
+  },
+  "detect": {
+   "edge": 0.284,
+   "far": 1.0,
+   "gap": 0.837,
+   "overlap": 0.085,
+   "partial": 0.793
+  }
+ }
+}

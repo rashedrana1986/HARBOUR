@@ -1,0 +1,926 @@
+{
+ "Heart": {
+  "HARBOUR": {
+   "cfg": {
+    "mu": 0.1,
+    "prior": 0.0
+   },
+   "sel_macro_f1": 0.7083333333333333,
+   "tune_seconds": 0.2474377155303955
+  },
+  "Poisson": {
+   "cfg": {},
+   "sel_macro_f1": 0.7083333333333333,
+   "tune_seconds": 0.029018878936767578
+  },
+  "LogReg": {
+   "cfg": {
+    "C": 0.1,
+    "cw": "balanced"
+   },
+   "sel_macro_f1": 0.8090909090909091,
+   "tune_seconds": 0.04926037788391113
+  },
+  "kNN": {
+   "cfg": {
+    "k": 15,
+    "w": "distance"
+   },
+   "sel_macro_f1": 0.7083333333333333,
+   "tune_seconds": 0.03439211845397949
+  },
+  "RF": {
+   "cfg": {
+    "mf": "sqrt",
+    "leaf": 5,
+    "cw": null
+   },
+   "sel_macro_f1": 0.7597254004576659,
+   "tune_seconds": 6.406004905700684
+  },
+  "XGBoost": {
+   "cfg": {
+    "depth": 8,
+    "lr": 0.1,
+    "bal": true
+   },
+   "sel_macro_f1": 0.8090909090909091,
+   "tune_seconds": 1.410139799118042
+  },
+  "MLP": {
+   "cfg": {
+    "width": 256,
+    "dropout": 0.1,
+    "balanced": false
+   },
+   "sel_macro_f1": 0.8090909090909091,
+   "tune_seconds": 1.9968078136444092
+  },
+  "ResNet": {
+   "cfg": {
+    "d": 128,
+    "dropout": 0.3,
+    "balanced": true
+   },
+   "sel_macro_f1": 0.8090909090909091,
+   "tune_seconds": 2.219663143157959
+  },
+  "FT-Transformer": {
+   "cfg": {
+    "d_token": 64,
+    "n_layers": 2,
+    "balanced": false
+   },
+   "sel_macro_f1": 0.8090909090909091,
+   "tune_seconds": 2.069843053817749
+  },
+  "HARBOUR2": {
+   "cfg": {
+    "mu": 0.1,
+    "prior": 0.0
+   },
+   "sel_macro_f1": 0.7083333333333333,
+   "tune_seconds": 0.328014612197876
+  }
+ },
+ "DryBean": {
+  "HARBOUR": {
+   "cfg": {
+    "mu": 0.3,
+    "prior": 1.0
+   },
+   "sel_macro_f1": 0.9275992533275005,
+   "tune_seconds": 6.188374280929565
+  },
+  "Poisson": {
+   "cfg": {},
+   "sel_macro_f1": 0.9104675313901555,
+   "tune_seconds": 1.6833975315093994
+  },
+  "LogReg": {
+   "cfg": {
+    "C": 10.0,
+    "cw": "balanced"
+   },
+   "sel_macro_f1": 0.9333793244950701,
+   "tune_seconds": 1.8098444938659668
+  },
+  "kNN": {
+   "cfg": {
+    "k": 15,
+    "w": "distance"
+   },
+   "sel_macro_f1": 0.9241605830534264,
+   "tune_seconds": 0.5014326572418213
+  },
+  "RF": {
+   "cfg": {
+    "mf": "sqrt",
+    "leaf": 5,
+    "cw": null
+   },
+   "sel_macro_f1": 0.9213907036211536,
+   "tune_seconds": 63.80065560340881
+  },
+  "XGBoost": {
+   "cfg": {
+    "depth": 8,
+    "lr": 0.1,
+    "bal": true
+   },
+   "sel_macro_f1": 0.9338797221684869,
+   "tune_seconds": 13.146023035049438
+  },
+  "MLP": {
+   "cfg": {
+    "width": 256,
+    "dropout": 0.1,
+    "balanced": false
+   },
+   "sel_macro_f1": 0.9351870505200802,
+   "tune_seconds": 11.684221029281616
+  },
+  "ResNet": {
+   "cfg": {
+    "d": 128,
+    "dropout": 0.3,
+    "balanced": false
+   },
+   "sel_macro_f1": 0.9384245181257216,
+   "tune_seconds": 20.030518770217896
+  },
+  "FT-Transformer": {
+   "cfg": {
+    "d_token": 128,
+    "n_layers": 3,
+    "balanced": true
+   },
+   "sel_macro_f1": 0.9315229029784796,
+   "tune_seconds": 89.89509463310242
+  },
+  "HARBOUR2": {
+   "cfg": {
+    "mu": 0.3,
+    "prior": 1.0
+   },
+   "sel_macro_f1": 0.9275992533275005,
+   "tune_seconds": 8.396646499633789
+  }
+ },
+ "Diabetes": {
+  "HARBOUR": {
+   "cfg": {
+    "mu": 0.1,
+    "prior": 0.0
+   },
+   "sel_macro_f1": 0.4801146039951113,
+   "tune_seconds": 10.873064756393433
+  },
+  "Poisson": {
+   "cfg": {},
+   "sel_macro_f1": 0.5241576366633045,
+   "tune_seconds": 1.2761054039001465
+  },
+  "LogReg": {
+   "cfg": {
+    "C": 10.0,
+    "cw": "balanced"
+   },
+   "sel_macro_f1": 0.4912328748596854,
+   "tune_seconds": 3.2586748600006104
+  },
+  "kNN": {
+   "cfg": {
+    "k": 5,
+    "w": "uniform"
+   },
+   "sel_macro_f1": 0.4777327935222672,
+   "tune_seconds": 3.5488479137420654
+  },
+  "RF": {
+   "cfg": {
+    "mf": "sqrt",
+    "leaf": 5,
+    "cw": "balanced_subsample"
+   },
+   "sel_macro_f1": 0.527722167685684,
+   "tune_seconds": 74.31946754455566
+  },
+  "XGBoost": {
+   "cfg": {
+    "depth": 8,
+    "lr": 0.05,
+    "bal": true
+   },
+   "sel_macro_f1": 0.5461321592708455,
+   "tune_seconds": 11.69262170791626
+  },
+  "MLP": {
+   "cfg": {
+    "width": 256,
+    "dropout": 0.3,
+    "balanced": true
+   },
+   "sel_macro_f1": 0.4808705401710977,
+   "tune_seconds": 14.2954683303833
+  },
+  "ResNet": {
+   "cfg": {
+    "d": 128,
+    "dropout": 0.3,
+    "balanced": true
+   },
+   "sel_macro_f1": 0.48625244378194826,
+   "tune_seconds": 24.43400549888611
+  },
+  "FT-Transformer": {
+   "cfg": {
+    "d_token": 64,
+    "n_layers": 2,
+    "balanced": true
+   },
+   "sel_macro_f1": 0.5325224748810153,
+   "tune_seconds": 980.0942986011505
+  },
+  "HARBOUR2": {
+   "cfg": {
+    "mu": 0.1,
+    "prior": 0.0
+   },
+   "sel_macro_f1": 0.4801146039951113,
+   "tune_seconds": 12.07433295249939
+  }
+ },
+ "NSL-KDD": {
+  "HARBOUR": {
+   "cfg": {
+    "mu": 0.3,
+    "prior": 1.0
+   },
+   "sel_macro_f1": 0.7850403556283124,
+   "tune_seconds": 8.957747459411621
+  },
+  "Poisson": {
+   "cfg": {},
+   "sel_macro_f1": 0.5903344323051131,
+   "tune_seconds": 2.3465802669525146
+  },
+  "LogReg": {
+   "cfg": {
+    "C": 1.0,
+    "cw": null
+   },
+   "sel_macro_f1": 0.7778998552337434,
+   "tune_seconds": 21.855237245559692
+  },
+  "kNN": {
+   "cfg": {
+    "k": 5,
+    "w": "distance"
+   },
+   "sel_macro_f1": 0.7740117763609018,
+   "tune_seconds": 3.362605571746826
+  },
+  "RF": {
+   "cfg": {
+    "mf": 0.3,
+    "leaf": 1,
+    "cw": "balanced_subsample"
+   },
+   "sel_macro_f1": 0.7886298926843638,
+   "tune_seconds": 41.485695362091064
+  },
+  "XGBoost": {
+   "cfg": {
+    "depth": 8,
+    "lr": 0.05,
+    "bal": false
+   },
+   "sel_macro_f1": 0.7932601188411657,
+   "tune_seconds": 13.65506649017334
+  },
+  "MLP": {
+   "cfg": {
+    "width": 512,
+    "dropout": 0.1,
+    "balanced": false
+   },
+   "sel_macro_f1": 0.9716129428479621,
+   "tune_seconds": 32.40936779975891
+  },
+  "ResNet": {
+   "cfg": {
+    "d": 128,
+    "dropout": 0.1,
+    "balanced": true
+   },
+   "sel_macro_f1": 0.7992023769578298,
+   "tune_seconds": 52.179338693618774
+  },
+  "FT-Transformer": {
+   "cfg": {
+    "d_token": 128,
+    "n_layers": 3,
+    "balanced": false
+   },
+   "sel_macro_f1": 0.9815728444682696,
+   "tune_seconds": 1348.3960292339325
+  },
+  "HARBOUR2": {
+   "cfg": {
+    "mu": 0.3,
+    "prior": 1.0
+   },
+   "sel_macro_f1": 0.7850403556283124,
+   "tune_seconds": 9.973296880722046
+  }
+ },
+ "Covertype": {
+  "HARBOUR": {
+   "cfg": {
+    "mu": 3.0,
+    "prior": 1.0
+   },
+   "sel_macro_f1": 0.7274512352417258,
+   "tune_seconds": 9.71084713935852
+  },
+  "Poisson": {
+   "cfg": {},
+   "sel_macro_f1": 0.32297562391777496,
+   "tune_seconds": 1.3035035133361816
+  },
+  "LogReg": {
+   "cfg": {
+    "C": 10.0,
+    "cw": null
+   },
+   "sel_macro_f1": 0.5401723531879162,
+   "tune_seconds": 15.51953935623169
+  },
+  "kNN": {
+   "cfg": {
+    "k": 5,
+    "w": "distance"
+   },
+   "sel_macro_f1": 0.7604084154176912,
+   "tune_seconds": 3.0231423377990723
+  },
+  "RF": {
+   "cfg": {
+    "mf": 0.3,
+    "leaf": 1,
+    "cw": null
+   },
+   "sel_macro_f1": 0.7707451056020052,
+   "tune_seconds": 105.1957175731659
+  },
+  "XGBoost": {
+   "cfg": {
+    "depth": 8,
+    "lr": 0.05,
+    "bal": true
+   },
+   "sel_macro_f1": 0.7999439436608369,
+   "tune_seconds": 80.1519103050232
+  },
+  "MLP": {
+   "cfg": {
+    "width": 512,
+    "dropout": 0.3,
+    "balanced": false
+   },
+   "sel_macro_f1": 0.8098628081423481,
+   "tune_seconds": 57.02981615066528
+  },
+  "ResNet": {
+   "cfg": {
+    "d": 128,
+    "dropout": 0.3,
+    "balanced": false
+   },
+   "sel_macro_f1": 0.8003690731654897,
+   "tune_seconds": 102.71520924568176
+  },
+  "FT-Transformer": {
+   "cfg": {
+    "d_token": 128,
+    "n_layers": 2,
+    "balanced": false
+   },
+   "sel_macro_f1": 0.7691599050186403,
+   "tune_seconds": 945.1226234436035
+  },
+  "HARBOUR2": {
+   "cfg": {
+    "mu": 3.0,
+    "prior": 1.0
+   },
+   "sel_macro_f1": 0.7274512352417258,
+   "tune_seconds": 10.432371616363525
+  }
+ },
+ "UNSW-NB15": {
+  "HARBOUR": {
+   "cfg": {
+    "mu": 1.0,
+    "prior": 1.0
+   },
+   "sel_macro_f1": 0.4960348895290133,
+   "tune_seconds": 15.947908163070679
+  },
+  "Poisson": {
+   "cfg": {},
+   "sel_macro_f1": 0.29412846023493044,
+   "tune_seconds": 5.039281129837036
+  },
+  "LogReg": {
+   "cfg": {
+    "C": 10.0,
+    "cw": null
+   },
+   "sel_macro_f1": 0.45668755346500783,
+   "tune_seconds": 93.85899019241333
+  },
+  "kNN": {
+   "cfg": {
+    "k": 5,
+    "w": "distance"
+   },
+   "sel_macro_f1": 0.4823760762319981,
+   "tune_seconds": 3.5925328731536865
+  },
+  "RF": {
+   "cfg": {
+    "mf": "sqrt",
+    "leaf": 5,
+    "cw": "balanced_subsample"
+   },
+   "sel_macro_f1": 0.557964460380094,
+   "tune_seconds": 108.93190097808838
+  },
+  "XGBoost": {
+   "cfg": {
+    "depth": 8,
+    "lr": 0.05,
+    "bal": true
+   },
+   "sel_macro_f1": 0.56171010515692,
+   "tune_seconds": 41.50679588317871
+  },
+  "MLP": {
+   "cfg": {
+    "width": 256,
+    "dropout": 0.3,
+    "balanced": false
+   },
+   "sel_macro_f1": 0.5039101386474226,
+   "tune_seconds": 43.51664423942566
+  },
+  "ResNet": {
+   "cfg": {
+    "d": 128,
+    "dropout": 0.1,
+    "balanced": false
+   },
+   "sel_macro_f1": 0.5040146317509462,
+   "tune_seconds": 59.273857831954956
+  },
+  "FT-Transformer": {
+   "cfg": {
+    "d_token": 128,
+    "n_layers": 2,
+    "balanced": false
+   },
+   "sel_macro_f1": 0.5381378816764367,
+   "tune_seconds": 1010.5892865657806
+  },
+  "HARBOUR2": {
+   "cfg": {
+    "mu": 1.0,
+    "prior": 1.0
+   },
+   "sel_macro_f1": 0.4960348895290133,
+   "tune_seconds": 16.0568904876709
+  }
+ },
+ "Dermatology": {
+  "HARBOUR": {
+   "cfg": {
+    "mu": 0.1,
+    "prior": 0.0
+   },
+   "sel_macro_f1": 1.0,
+   "tune_seconds": 0.2957308292388916
+  },
+  "HARBOUR2": {
+   "cfg": {
+    "mu": 0.1,
+    "prior": 0.0
+   },
+   "sel_macro_f1": 1.0,
+   "tune_seconds": 0.39540815353393555
+  },
+  "Poisson": {
+   "cfg": {},
+   "sel_macro_f1": 1.0,
+   "tune_seconds": 0.047302961349487305
+  },
+  "LogReg": {
+   "cfg": {
+    "C": 0.01,
+    "cw": null
+   },
+   "sel_macro_f1": 1.0,
+   "tune_seconds": 0.09123039245605469
+  },
+  "kNN": {
+   "cfg": {
+    "k": 5,
+    "w": "uniform"
+   },
+   "sel_macro_f1": 1.0,
+   "tune_seconds": 0.033629417419433594
+  },
+  "RF": {
+   "cfg": {
+    "mf": "sqrt",
+    "leaf": 1,
+    "cw": null
+   },
+   "sel_macro_f1": 1.0,
+   "tune_seconds": 6.339140892028809
+  },
+  "XGBoost": {
+   "cfg": {
+    "depth": 4,
+    "lr": 0.05,
+    "bal": false
+   },
+   "sel_macro_f1": 1.0,
+   "tune_seconds": 10.645815372467041
+  },
+  "MLP": {
+   "cfg": {
+    "width": 256,
+    "dropout": 0.1,
+    "balanced": false
+   },
+   "sel_macro_f1": 1.0,
+   "tune_seconds": 6.337877511978149
+  },
+  "ResNet": {
+   "cfg": {
+    "d": 128,
+    "dropout": 0.1,
+    "balanced": false
+   },
+   "sel_macro_f1": 1.0,
+   "tune_seconds": 2.4842123985290527
+  },
+  "FT-Transformer": {
+   "cfg": {
+    "d_token": 128,
+    "n_layers": 2,
+    "balanced": false
+   },
+   "sel_macro_f1": 1.0,
+   "tune_seconds": 6.1856889724731445
+  }
+ },
+ "Soybean": {
+  "HARBOUR": {
+   "cfg": {
+    "mu": 3.0,
+    "prior": 1.0
+   },
+   "sel_macro_f1": 0.9018518518518519,
+   "tune_seconds": 0.435131311416626
+  },
+  "HARBOUR2": {
+   "cfg": {
+    "mu": 3.0,
+    "prior": 1.0
+   },
+   "sel_macro_f1": 0.9018518518518519,
+   "tune_seconds": 0.4905078411102295
+  },
+  "Poisson": {
+   "cfg": {},
+   "sel_macro_f1": 0.7660894660894662,
+   "tune_seconds": 0.0474698543548584
+  },
+  "LogReg": {
+   "cfg": {
+    "C": 1.0,
+    "cw": "balanced"
+   },
+   "sel_macro_f1": 0.9660968660968661,
+   "tune_seconds": 0.33437037467956543
+  },
+  "kNN": {
+   "cfg": {
+    "k": 5,
+    "w": "uniform"
+   },
+   "sel_macro_f1": 0.8806980056980057,
+   "tune_seconds": 0.037064313888549805
+  },
+  "RF": {
+   "cfg": {
+    "mf": "sqrt",
+    "leaf": 5,
+    "cw": "balanced_subsample"
+   },
+   "sel_macro_f1": 0.9692714692714692,
+   "tune_seconds": 6.948985815048218
+  },
+  "XGBoost": {
+   "cfg": {
+    "depth": 8,
+    "lr": 0.05,
+    "bal": false
+   },
+   "sel_macro_f1": 0.9720279720279721,
+   "tune_seconds": 13.37636137008667
+  },
+  "MLP": {
+   "cfg": {
+    "width": 512,
+    "dropout": 0.1,
+    "balanced": false
+   },
+   "sel_macro_f1": 0.9803418803418804,
+   "tune_seconds": 3.410184144973755
+  },
+  "ResNet": {
+   "cfg": {
+    "d": 128,
+    "dropout": 0.3,
+    "balanced": false
+   },
+   "sel_macro_f1": 0.9803418803418804,
+   "tune_seconds": 3.922177791595459
+  },
+  "FT-Transformer": {
+   "cfg": {
+    "d_token": 64,
+    "n_layers": 3,
+    "balanced": true
+   },
+   "sel_macro_f1": 0.9544973544973545,
+   "tune_seconds": 14.966157674789429
+  }
+ },
+ "Thyroid": {
+  "HARBOUR": {
+   "cfg": {
+    "mu": 3.0,
+    "prior": 0.0
+   },
+   "sel_macro_f1": 0.6667572114726585,
+   "tune_seconds": 3.198673963546753
+  },
+  "HARBOUR2": {
+   "cfg": {
+    "mu": 3.0,
+    "prior": 0.0
+   },
+   "sel_macro_f1": 0.6667572114726585,
+   "tune_seconds": 3.694998264312744
+  },
+  "Poisson": {
+   "cfg": {},
+   "sel_macro_f1": 0.4442824776341336,
+   "tune_seconds": 1.2041382789611816
+  },
+  "LogReg": {
+   "cfg": {
+    "C": 1.0,
+    "cw": "balanced"
+   },
+   "sel_macro_f1": 0.8703190422338004,
+   "tune_seconds": 0.4006030559539795
+  },
+  "kNN": {
+   "cfg": {
+    "k": 5,
+    "w": "uniform"
+   },
+   "sel_macro_f1": 0.6853408029878619,
+   "tune_seconds": 0.19944071769714355
+  },
+  "RF": {
+   "cfg": {
+    "mf": "sqrt",
+    "leaf": 1,
+    "cw": "balanced_subsample"
+   },
+   "sel_macro_f1": 0.9785026306184506,
+   "tune_seconds": 9.326648950576782
+  },
+  "XGBoost": {
+   "cfg": {
+    "depth": 8,
+    "lr": 0.05,
+    "bal": false
+   },
+   "sel_macro_f1": 0.9782575227900178,
+   "tune_seconds": 5.4644269943237305
+  },
+  "MLP": {
+   "cfg": {
+    "width": 512,
+    "dropout": 0.3,
+    "balanced": false
+   },
+   "sel_macro_f1": 0.9112301131936476,
+   "tune_seconds": 9.771574020385742
+  },
+  "ResNet": {
+   "cfg": {
+    "d": 256,
+    "dropout": 0.3,
+    "balanced": false
+   },
+   "sel_macro_f1": 0.9515641079338057,
+   "tune_seconds": 11.835198879241943
+  },
+  "FT-Transformer": {
+   "cfg": {
+    "d_token": 64,
+    "n_layers": 3,
+    "balanced": false
+   },
+   "sel_macro_f1": 0.9298078794866803,
+   "tune_seconds": 76.4767837524414
+  }
+ },
+ "Satimage": {
+  "HARBOUR": {
+   "cfg": {
+    "mu": 3.0,
+    "prior": 0.0
+   },
+   "sel_macro_f1": 0.91107577611929,
+   "tune_seconds": 4.089409112930298
+  },
+  "HARBOUR2": {
+   "cfg": {
+    "mu": 3.0,
+    "prior": 0.0
+   },
+   "sel_macro_f1": 0.91107577611929,
+   "tune_seconds": 4.750884294509888
+  },
+  "Poisson": {
+   "cfg": {},
+   "sel_macro_f1": 0.8310082490426954,
+   "tune_seconds": 0.5937459468841553
+  },
+  "LogReg": {
+   "cfg": {
+    "C": 10.0,
+    "cw": "balanced"
+   },
+   "sel_macro_f1": 0.8329031092285247,
+   "tune_seconds": 1.343735933303833
+  },
+  "kNN": {
+   "cfg": {
+    "k": 15,
+    "w": "distance"
+   },
+   "sel_macro_f1": 0.8842611898804561,
+   "tune_seconds": 0.1761941909790039
+  },
+  "RF": {
+   "cfg": {
+    "mf": 0.3,
+    "leaf": 5,
+    "cw": "balanced_subsample"
+   },
+   "sel_macro_f1": 0.9124608675806947,
+   "tune_seconds": 21.5026216506958
+  },
+  "XGBoost": {
+   "cfg": {
+    "depth": 8,
+    "lr": 0.1,
+    "bal": false
+   },
+   "sel_macro_f1": 0.9121932006550107,
+   "tune_seconds": 12.680860996246338
+  },
+  "MLP": {
+   "cfg": {
+    "width": 512,
+    "dropout": 0.1,
+    "balanced": false
+   },
+   "sel_macro_f1": 0.9152024039977052,
+   "tune_seconds": 12.516869306564331
+  },
+  "ResNet": {
+   "cfg": {
+    "d": 256,
+    "dropout": 0.3,
+    "balanced": false
+   },
+   "sel_macro_f1": 0.903910058804339,
+   "tune_seconds": 13.052531719207764
+  },
+  "FT-Transformer": {
+   "cfg": {
+    "d_token": 64,
+    "n_layers": 2,
+    "balanced": false
+   },
+   "sel_macro_f1": 0.9077722260148673,
+   "tune_seconds": 68.3852174282074
+  }
+ },
+ "Pendigits": {
+  "HARBOUR": {
+   "cfg": {
+    "mu": 0.3,
+    "prior": 0.0
+   },
+   "sel_macro_f1": 0.987191282546895,
+   "tune_seconds": 5.954625606536865
+  },
+  "HARBOUR2": {
+   "cfg": {
+    "mu": 0.3,
+    "prior": 0.0
+   },
+   "sel_macro_f1": 0.987191282546895,
+   "tune_seconds": 7.025334358215332
+  },
+  "Poisson": {
+   "cfg": {},
+   "sel_macro_f1": 0.902602904797198,
+   "tune_seconds": 3.5122506618499756
+  },
+  "LogReg": {
+   "cfg": {
+    "C": 1.0,
+    "cw": null
+   },
+   "sel_macro_f1": 0.9414599850176897,
+   "tune_seconds": 1.4506721496582031
+  },
+  "kNN": {
+   "cfg": {
+    "k": 5,
+    "w": "uniform"
+   },
+   "sel_macro_f1": 0.9858299773629792,
+   "tune_seconds": 0.33329272270202637
+  },
+  "RF": {
+   "cfg": {
+    "mf": "sqrt",
+    "leaf": 1,
+    "cw": "balanced_subsample"
+   },
+   "sel_macro_f1": 0.9873986339723855,
+   "tune_seconds": 21.533620834350586
+  },
+  "XGBoost": {
+   "cfg": {
+    "depth": 4,
+    "lr": 0.05,
+    "bal": false
+   },
+   "sel_macro_f1": 0.9897299452785052,
+   "tune_seconds": 61.7664749622345
+  },
+  "MLP": {
+   "cfg": {
+    "width": 256,
+    "dropout": 0.1,
+    "balanced": false
+   },
+   "sel_macro_f1": 0.9948954559874756,
+   "tune_seconds": 17.3320255279541
+  },
+  "ResNet": {
+   "cfg": {
+    "d": 256,
+    "dropout": 0.1,
+    "balanced": true
+   },
+   "sel_macro_f1": 0.9924261046477467,
+   "tune_seconds": 26.327724933624268
+  },
+  "FT-Transformer": {
+   "cfg": {
+    "d_token": 64,
+    "n_layers": 2,
+    "balanced": true
+   },
+   "sel_macro_f1": 0.9973985869515591,
+   "tune_seconds": 111.1318564414978
+  }
+ }
+}
